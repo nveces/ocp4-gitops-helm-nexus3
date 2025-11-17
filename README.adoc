@@ -1,0 +1,50 @@
+////
+echo "// EOF" >> README.adoc
+
+git init --initial-branch=main
+git config --local user.email "nvece@gmail.com"
+git config --local user.name "Nveces"
+git add README.adoc
+git add .
+git commit -m "first commit"
+git branch -M main
+
+git remote add origin git@github.com:nveces/ocp4-gitops-helm-nexus3.git
+git push -u origin main
+
+[source,shell,options=nowrap]
+[source,shell,subs="attributes,verbatim,quotes",options=nowrap]
+
+////
+include::doc/document-vars.adoc[leveloffset=+0]
+
+= {subject}
+
+[sidebar]
+{description} [.blue .small]##*[Created: 2024-04-25]*##
+
+[sidebar]
+[.green .normal]##*Updated: 2025-11-17*##
+
+
+toc::[]
+
+//:toc:
+
+
+== Quick Start
+
+To create the manifests for the OpenShift with the release name `nexus3` using the `lab` namespace values file, run the following commands:
+
+[source,shell,subs="attributes",options=nowrap]
+----
+cd {project_name}/bin
+./10-000-helm-templates.sh
+----
+
+
+[appendix]
+include::doc/appendix/000_index.adoc[leveloffset=+1]
+
+
+// EOF

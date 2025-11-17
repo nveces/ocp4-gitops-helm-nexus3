@@ -1,0 +1,42 @@
+// --------------------------------
+// Document Information
+// This document-vars.adoc file contains mainly static/routine variables for the README.adoc
+// --------------------------------
+:toc-title: Table of Contents
+
+:ocp_v: 4.x
+:ocp: OpenShift Container Platform
+:ocp_l: {ocp} {ocp_v}
+:ocp_s: OCP {ocp_v}
+:ocp_a: OCP
+
+:nexus_v: 3.58.1-2
+:nexus: Nexus3 OSS
+:nexus_n: {nexus} {nexus_v}
+:nexus_s: Nexus {nexus_v}
+
+:subject: Installing {nexus} using Helm on {ocp_s}
+:description: Helm project to install {nexus_n} on {ocp_s}
+
+:imagesdir: doc/images/
+
+:doctype: book
+:listing-caption: Listing
+:toc: left
+:toclevels: 4
+:sectnumlevels: 6
+:numbered:
+:chapter-label:
+:icons: font
+
+:revnumber: {gitdate}
+
+// --------------------------------
+// Other Vars
+// --------------------------------
+:project_name: ocp4-gitops-helm-nexus3
+:git_base: https://github.com/nveces
+:git_repo: {git_base}/{project_name}
+
+
+// EOF
